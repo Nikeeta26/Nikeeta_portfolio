@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Github, Linkedin } from 'lucide-react';
+import { Menu, X, Github, Linkedin, Instagram } from 'lucide-react';
 import { navigation, personalInfo } from '../data/portfolioData';
 import '../styles/global.css';
 import '../styles/components.css';
@@ -72,6 +72,9 @@ const Navbar = () => {
             <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin size={20} />
             </a>
+            <a href={personalInfo.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <Instagram size={20} />
+            </a>
           </div>
 
           <button
@@ -106,6 +109,9 @@ const Navbar = () => {
           </a>
           <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <Linkedin size={24} />
+          </a>
+          <a href={personalInfo.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <Instagram size={24} />
           </a>
         </div>
       </div>

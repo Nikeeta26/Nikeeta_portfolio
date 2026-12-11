@@ -1,4 +1,5 @@
-import { about } from '../data/portfolioData';
+import { FileText, ExternalLink } from 'lucide-react';
+import { about, documents } from '../data/portfolioData';
 import SectionHeading from '../components/SectionHeading';
 import '../styles/components.css';
 
@@ -30,6 +31,35 @@ const About = () => {
                 <span key={index} className="badge">
                   {highlight}
                 </span>
+              ))}
+            </div>
+          </div>
+
+          <div id="documents" className="documents-section">
+            <div className="documents-heading">
+              <span className="documents-icon"><FileText size={24} /></span>
+              <div>
+                <h3>Documents</h3>
+                <p>Additional links and shared documents.</p>
+              </div>
+            </div>
+
+            <div className="documents-grid">
+              {documents.map((document) => (
+                <a
+                  key={document.title}
+                  href={document.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="document-card"
+                >
+                  <span className="document-card-icon"><FileText size={22} /></span>
+                  <span className="document-card-content">
+                    <strong>{document.title}</strong>
+                    <span>{document.description}</span>
+                  </span>
+                  <ExternalLink size={18} />
+                </a>
               ))}
             </div>
           </div>

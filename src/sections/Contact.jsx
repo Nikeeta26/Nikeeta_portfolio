@@ -1,4 +1,4 @@
-import { Mail, Linkedin, Github, Download } from 'lucide-react';
+import { Mail, Linkedin, Github, Instagram } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 import PrimaryButton from '../components/PrimaryButton';
 import '../styles/components.css';
@@ -29,6 +29,10 @@ const Contact = () => {
             <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" className="contact-link">
               <Github size={20} />
               GitHub
+            </a>
+            <a href={personalInfo.instagram} target="_blank" rel="noopener noreferrer" className="contact-link">
+              <Instagram size={20} />
+              Instagram
             </a>
           </div>
           

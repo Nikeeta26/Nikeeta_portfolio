@@ -1,4 +1,4 @@
-import { Github, Linkedin, Code, Database, Cloud, Layout } from 'lucide-react';
+import { Github, Linkedin, Instagram, Code, Database, Cloud, Layout } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 import PrimaryButton from '../components/PrimaryButton';
 import '../styles/components.css';
@@ -35,6 +35,9 @@ const Hero = () => {
             </a>
             <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin size={24} />
+            </a>
+            <a href={personalInfo.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <Instagram size={24} />
             </a>
           </div>
           

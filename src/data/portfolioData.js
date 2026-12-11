@@ -10,6 +10,7 @@ export const personalInfo = {
   email: "nikeeta@example.com",
   linkedin: "https://linkedin.com/in/nikeeta",
   github: "https://github.com/nikeeta",
+  instagram: "https://www.instagram.com/nxtwithnikeeta/",
   resume: "/assets/resume.pdf"
 };
 
@@ -31,7 +32,7 @@ export const experience = [
   {
     company: "Tata Consultancy Services",
     title: "Full Stack Developer",
-    period: "2022 - Present",
+    period: "2025 - Present",
     project: "iBegin — Candidate Hiring Portal",
     description: "Contributing to the development and maintenance of a candidate hiring portal, working with application features, backend services, database operations, and application integration.",
     technologies: ["Java", "Spring Boot", "Angular", "React.js", "SQL", "Redis", "AWS"]
@@ -39,10 +40,10 @@ export const experience = [
   {
     company: "CloudMotive",
     title: "Full Stack Developer",
-    period: "2021 - 2022",
+    period: "2024 - 2025",
     project: "Aristo — Healthcare Portal",
     description: "Worked on a healthcare portal supporting patient-related workflows, application features, and frontend/backend integration.",
-    technologies: ["Java", "Spring Boot", "Angular", "React.js", "SQL", "AWS"]
+    technologies: ["Java", "Spring Boot", "React.js", "SQL", "AWS"]
   }
 ];
 
@@ -60,7 +61,7 @@ export const projects = [
     id: 2,
     title: "Aristo — Healthcare Portal",
     description: "A healthcare application focused on patient-related workflows, appointment scheduling, and medical record management.",
-    technologies: ["Java", "Spring Boot", "Angular", "React.js", "SQL", "AWS"],
+    technologies: ["Java", "Spring Boot", "React.js", "SQL", "AWS"],
     github: "https://github.com/nikeeta",
     liveDemo: null,
     image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
@@ -147,9 +148,18 @@ export const education = {
   score: "CGPA: 8.5/10"
 };
 
+export const documents = [
+  {
+    title: "Portfolio Document",
+    description: "View my shared document on Google Drive.",
+    url: "https://drive.google.com/file/d/1YAc3eyCTe2NV26f49q2WuFD9H4pG6qcS/view?usp=sharing"
+  }
+];
+
 export const navigation = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
+  { name: "Documents", href: "#documents" },
   { name: "Experience", href: "#experience" },
   { name: "Projects", href: "#projects" },
   { name: "Skills", href: "#skills" },

@@ -1,4 +1,4 @@
-import { Github, Linkedin } from 'lucide-react';
+import { Github, Linkedin, Instagram } from 'lucide-react';
 import { navigation, personalInfo } from '../data/portfolioData';
 import '../styles/components.css';
 
@@ -25,6 +25,9 @@ const Footer = () => {
             </a>
             <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin size={20} />
+            </a>
+            <a href={personalInfo.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <Instagram size={20} />
             </a>
           </div>
         </div>
