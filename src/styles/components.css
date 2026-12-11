@@ -327,44 +327,79 @@
   gap: var(--spacing-sm);
 }
 
-.documents-section {
-  margin-top: var(--spacing-2xl);
-  padding: var(--spacing-lg);
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-xl);
+.hero-visual-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
 }
 
-.documents-heading {
+.hero-tech-stack {
   display: flex;
-  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.documents-trigger {
+  gap: var(--spacing-xs);
+}
+
+.documents-dialog {
+  width: min(520px, calc(100% - 2rem));
+  max-height: min(80vh, 640px);
+  margin: auto;
+  padding: var(--spacing-lg);
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.documents-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.documents-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
   gap: var(--spacing-md);
   margin-bottom: var(--spacing-lg);
 }
 
-.documents-heading h3 {
+.documents-dialog-header h2 {
+  font-size: 1.5rem;
   margin-bottom: var(--spacing-xs);
 }
 
-.documents-heading p {
+.documents-dialog-header p {
+  margin-bottom: 0;
   color: var(--text-muted);
-  font-size: 0.95rem;
 }
 
-.documents-icon {
+.documents-dialog-close {
   display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 48px;
-  height: 48px;
-  color: var(--accent-violet);
-  background: rgba(139, 92, 246, 0.12);
-  border-radius: var(--radius-lg);
+  flex: 0 0 auto;
+  padding: var(--spacing-xs);
+  color: var(--text-secondary);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
 }
 
-.documents-grid {
+.documents-dialog-close:hover {
+  color: var(--text-primary);
+  background: var(--bg-card);
+}
+
+.documents-dialog-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: var(--spacing-md);
 }
 

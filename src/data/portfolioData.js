@@ -11,7 +11,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/nikeeta",
   github: "https://github.com/nikeeta",
   instagram: "https://www.instagram.com/nxtwithnikeeta/",
-  resume: "/assets/resume.pdf"
+  resume: "https://drive.google.com/file/d/1Xw7uwDHy5lnRvZbB6kdt8GxX0AMameXp/view?usp=sharing"
 };
 
 export const about = {
@@ -150,9 +150,14 @@ export const education = {
 
 export const documents = [
   {
-    title: "Portfolio Document",
+    title: "Backend_Concepts_Guide_Detailed",
     description: "View my shared document on Google Drive.",
-    url: "https://drive.google.com/file/d/1YAc3eyCTe2NV26f49q2WuFD9H4pG6qcS/view?usp=sharing"
+    url: "https://drive.google.com/file/d/1QbJA061XyrLEc9-mLPDVkw3dSnNQOz6h/view?usp=drive_link"
+  },
+  {
+    title: "Git, AWS and SQL reference, Kubernetes, Docker",
+    description: "View my shared document on Google Drive.",
+    url: "https://drive.google.com/file/d/1YAc3eyCTe2NV26f49q2WuFD9H4pG6qcS/view?usp=drive_link"
   }
 ];
 
